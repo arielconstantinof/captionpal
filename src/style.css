@@ -1,0 +1,7 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #faf7f2; color: #222; }
+.cp { max-width: 520px; margin: 10vh auto; padding: 0 20px; }
+.sub { color: #777; margin-top: -8px; }
+textarea { width: 100%; min-height: 90px; padding: 10px; border: 1px solid #ddd; border-radius: 8px; font: inherit; }
+button { margin-top: 10px; padding: 10px 16px; border: 0; border-radius: 8px; background: #222; color: #fff; cursor: pointer; }
+.out { min-height: 2em; font-size: 1.1em; }
+footer { margin-top: 40px; color: #aaa; font-size: 12px; }
